@@ -2,7 +2,7 @@
 
 A small queue system for one service center with one counter. Customers take a ticket staff serve them one at a time.
 
-**Stack:** Laravel (11 or 12) backend, React frontend (Vite), polling every 4 seconds. MySQL or PostgreSQL.
+**Stack:** Laravel backend, React frontend , polling every 4 seconds. MySQL or PostgreSQL.
 
 Laravel serves one small Blade page (`resources/views/app.blade.php`) that mounts the React app. Each route (`/`, `/staff/login`, `/staff`) renders that page with a different React screen. The staff login still uses Laravel's normal session authentication.
 
