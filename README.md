@@ -127,7 +127,7 @@ Errors: 422 for validation, 401/419 for session problems, 404 for unknown ticket
 
 - One center one counter so one serving ticket is a global rule.
 - Ticket numbers restart at 1 each day (app timezone, `APP_TIMEZONE`).
-- "Customers ahead" means customers still **waiting** in front of you. The person being served is shown separately as "Now serving".
+- Customers ahead means customers still **waiting** in front of you. The person being served is shown separately as "Now serving".
 - Queue order is ticket id order, which matches number order because issuing is serialised by the counter lock.
 - Staff may skip a waiting customer (e.g. they left), not only the one being served.
 - Customers are identified by an unguessable `public_id` in the API and by browser storage on the page. There is no login, so clearing browser data loses the link to the ticket.
