@@ -141,11 +141,4 @@ Errors: 422 for validation, 401/419 for session problems, 404 for unknown ticket
 - Waiting/serving tickets from a previous day stay visible on the dashboard until handled. Completed and skipped lists show today only (last 20 each).
 - Taking a ticket is rate limited to 10 per minute per IP; login to 5 per minute.
 
-## Unfinished / not done
 
-- WebSockets bonus: **not attempted**. Polling only.
-- No way for a customer to cancel their own ticket.
-- Nothing stops one person taking several tickets.
-- Tests do not simulate truly parallel requests; concurrency safety relies on row locks and the unique constraints described above.
-- Not styled beyond basic readability, as requested.
-- The React app is a set of small screens chosen by the Laravel route, not a client-side router. This keeps Laravel's own route protection (`auth` middleware) in charge of staff pages.
