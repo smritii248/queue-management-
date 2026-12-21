@@ -54,13 +54,6 @@ php artisan test     # backend: queue rules, validation, auth (in-memory SQLite,
 npm test             # frontend: React screens against a mocked API
 ```
 
-## Staff login
-
-| Email | Password |
-|-------|----------|
-| staff@example.com | password |
-
-Created by `StaffUserSeeder`. Change it before using this anywhere real.
 
 ## How it works
 
