@@ -1,4 +1,4 @@
-# Queue Management System
+# Queue System
 
 A small queue system for one service center with one counter. Customers take a ticket staff serve them one at a time.
 
@@ -21,7 +21,7 @@ npm install -D @vitejs/plugin-react vitest jsdom @testing-library/react @testing
 npm pkg set scripts.test="vitest run"
 ```
 
-(If you used `install.sh`, the `npm` lines already ran.)
+
 
 Edit `.env` and set your database (create an empty database first):
 
@@ -132,7 +132,7 @@ Errors: 422 for validation, 401/419 for session problems, 404 for unknown ticket
 
 ## Assumptions
 
-- One center, one counter, so "one serving ticket" is a global rule.
+- One center one counter so one serving ticket is a global rule.
 - Ticket numbers restart at 1 each day (app timezone, `APP_TIMEZONE`).
 - "Customers ahead" means customers still **waiting** in front of you. The person being served is shown separately as "Now serving".
 - Queue order is ticket id order, which matches number order because issuing is serialised by the counter lock.
