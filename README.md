@@ -132,6 +132,6 @@ Errors: 422 for validation, 401/419 for session problems, 404 for unknown ticket
 - Staff may skip a waiting customer (e.g. they left), not only the one being served.
 - Customers are identified by an unguessable `public_id` in the API and by browser storage on the page. There is no login, so clearing browser data loses the link to the ticket.
 - Waiting/serving tickets from a previous day stay visible on the dashboard until handled. Completed and skipped lists show today only (last 20 each).
-- Taking a ticket is rate limited to 10 per minute per IP; login to 5 per minute.
+- Taking a ticket is rate limited to 10 per minute per IP login to 5 per minute.
 
 
