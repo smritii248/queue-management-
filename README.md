@@ -1,6 +1,6 @@
 # Queue Management System
 
-A small queue system for one service center with one counter. Customers take a ticket; staff serve them one at a time.
+A small queue system for one service center with one counter. Customers take a ticket staff serve them one at a time.
 
 **Stack:** Laravel (11 or 12) backend, React frontend (Vite), polling every 4 seconds. MySQL or PostgreSQL.
 
